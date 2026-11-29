@@ -1,6 +1,76 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "items": [
+  {
+   "title": "Szellők szárnyán - Huszka est a IV-es stúdióban",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-eE1zRUFpZzBqL1JBWit6ZDdSa0N1WDhQbER1ZElIZEx4UmE2Z1NxR29YST0",
+   "desc": "Huszka Jenő négy operettjének – Mária főhadnagy, Bob herceg, Gül baba, Lili bárónő – legnagyobb slágerei hangzanak el a műsorban. Közreműködik: Bács Ferenc; Pászthy Júlia; Tiboldi…",
+   "first_seen": "2026-11-29",
+   "type": "műsor"
+  },
+  {
+   "title": "Vers mindenkinek Kormos István: Nagymama háza",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=VmVycyBtaW5kZW5raW5law==",
+   "desc": "Kormos István Nagymama háza című versét Dörner György adja elő.",
+   "first_seen": "2026-11-29",
+   "type": "sorozat"
+  },
+  {
+   "title": "RÉS Kemény Henrik",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=UsOJUw==",
+   "desc": "Kemény Henrik bábművész 75. születésnapja alkalmából készült rövid riportfilmünket láthatják.",
+   "first_seen": "2026-11-29",
+   "type": "sorozat"
+  },
+  {
+   "title": "Pestbeszéd Vajdai Vilmos",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=UGVzdGJlc3rDqWQ=",
+   "desc": "A Pestbeszéd a város és a benne élő ember különleges viszonyáról szól. Ismert és megismerendő művészek vallanak első szerelmekről, barátságokról, városi kalandokról és mindarról,…",
+   "first_seen": "2026-11-29",
+   "type": "sorozat"
+  },
+  {
+   "title": "Barbárok",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-Y0lMcE8wckh1RDR4dFNzYVZURVRhdENLc3VMRG1kdlVWV0FEdmp3bUh1WT0",
+   "desc": "A nagyvárosból érkezett két vasútépítő mérnök felkavarja a század eleji oroszországi falu nyugalmát. Ciganov kiégett, középkorú világfi, aki az embereket hol iszákosságra, hol…",
+   "first_seen": "2026-11-29",
+   "type": "műsor"
+  },
+  {
+   "title": "Égető Eszter 1. rész Árnyékok",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4lnZXTFkSBFc3p0ZXI=",
+   "desc": "Égető Esztert nagyszülei nevelik. Édesanyja tüdőbeteg és nemsokára meg is hal, de halálos ágyán még váltót ír alá férjének a Nagytata kontójára. Az édesapa csőd szélén álló…",
+   "first_seen": "2026-11-29",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 205. A szerencse lánya",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "A nagy lottónyeremény a Szép és a Kövér család fantáziáját is megmozgatja, ám nem sejtik, hogy a lottózás váratlan események sorát indítja el. A sort Hajnalka kezdi, aki miatt nem…",
+   "first_seen": "2026-11-29",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 206. A mi titkunk",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "A Szép család örömmel látja, hogy a Nagymama barátnőre talált Rózsika személyében. Pici nagymamája elbűvölő beszélgetőtárs és szenvedélyes turista, így a Nagymama is egyre többet…",
+   "first_seen": "2026-11-29",
+   "type": "sorozat"
+  },
+  {
+   "title": "Magyar örökség Nagy László",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIMO2csO2a3PDqWc=",
+   "desc": "Nagy László Kossuth- és háromszoros József Attila-díjas költőt 1998-ban Magyar Örökség díjjal tüntették ki. Nagy László pályája során ahhoz a költői hagyományhoz ragaszkodott,…",
+   "first_seen": "2026-11-29",
+   "type": "sorozat"
+  },
+  {
+   "title": "Élő népzene XXIX. Országos Táncháztalálkozó - 3. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4lsxZEgbsOpcHplbmU=",
+   "desc": "A táncháztalálkozók során az ország, a világ különböző részeiről érkező zene- és táncszeretettel mélyen átitatott közönség gyűlik össze, valamint természetesen táncosok,…",
+   "first_seen": "2026-11-29",
+   "type": "sorozat"
+  },
   {
    "title": "Budapesti Zenei Hetek Cherubini: Anakreon nyitány",
    "url": "https://nemzetiarchivum.hu/m3/open?series=QnVkYXBlc3RpIFplbmVpIEhldGVr",
