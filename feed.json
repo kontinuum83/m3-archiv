@@ -1,6 +1,76 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "items": [
+  {
+   "title": "Zene, táj, város Székesfehérvár",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=WmVuZSwgdMOhaiwgdsOhcm9z",
+   "desc": "Székesfehérvár és környéke különleges világát mutatja be kisfilmünk, melyben a történelmi város és a természeti táj harmóniája zenével, irodalommal és képzőművészeti alkotásokkal…",
+   "first_seen": "2026-11-30",
+   "type": "sorozat"
+  },
+  {
+   "title": "Operett est",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-ZVdSNzExVXVvSWNUNzlGeEF2NUwvNmtZVU5YMHJLajhkMWdYMGxvQlk4RT0",
+   "desc": "A műsorban elhangzó művek: Offenbach: Orfeusz az alvilágban – Kánkán (Fővárosi Operettszínház Tánckara); Planquette: A corneville-i harangok – Henry márki dala (Radnai György);…",
+   "first_seen": "2026-11-30",
+   "type": "műsor"
+  },
+  {
+   "title": "Magyar évszázadok A köztársaság kikiáltása",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIMOpdnN6w6F6YWRvaw==",
+   "desc": "A magyar évszázadok nemzetünk történelmét mutatja be a legfontosabb jogi mozzanatokon és törvényeken keresztül. A mai adásban a szovjetek bevonulását, a második köztársaság…",
+   "first_seen": "2026-11-30",
+   "type": "sorozat"
+  },
+  {
+   "title": "Pestbeszéd Bojár Iván András",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=UGVzdGJlc3rDqWQ=",
+   "desc": "A Pestbeszéd a város és a benne élő ember különleges viszonyáról szól. Ismert és megismerendő művészek vallanak első szerelmekről, barátságokról, városi kalandokról és mindarról,…",
+   "first_seen": "2026-11-30",
+   "type": "sorozat"
+  },
+  {
+   "title": "Ping pong suli 6. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=UGluZyBwb25nIHN1bGk=",
+   "desc": "A Ping pong suli hatodik (befejező) részében a páros játékkal ismerkedhetünk meg.",
+   "first_seen": "2026-11-30",
+   "type": "sorozat"
+  },
+  {
+   "title": "Sztársáv - Szórakoztató műsor valódi sztárokkal Müller Péter",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=U3p0w6Fyc8OhdiAtIFN6w7NyYWtvenRhdMOzIG3FsXNvciB2YWzDs2RpIHN6dMOhcm9ra2Fs",
+   "desc": "A Sztársáv vendégei olyan színészek, énekesek, sportolók, közéleti személyiségek, akik teljesítményükkel, munkásságukkal szolgáltak rá a közönség szeretetére. A mai adásban Müller…",
+   "first_seen": "2026-11-30",
+   "type": "sorozat"
+  },
+  {
+   "title": "Liszt Ferenc Otthon - haza",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TGlzenQgRmVyZW5j",
+   "desc": "Liszt Ferenc a nagyherceg meghívását elfogadva Weimarban telepedik le Carolyne-nál. Weimari otthonuk csakhamar a zenei és kulturális élet központja lesz.",
+   "first_seen": "2026-11-30",
+   "type": "sorozat"
+  },
+  {
+   "title": "Hungarian Dracula",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-dThPL2hFUkxWNlJBY085RytZZGVVMzNFUldvWmV3bDFMRGpNUHIvLzhiND0",
+   "desc": "Böszörményi Géza tévéfilmje 1953-ban játszódik. Kovács Lajos, az egykori profi bokszoló, aki a háború előtt „Hungarian Dracula” néven bejárta a fél világot, most egy gyárban…",
+   "first_seen": "2026-11-30",
+   "type": "műsor"
+  },
+  {
+   "title": "Família Kft. 208. Az első szerelem",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Az ikrek elsős gimnazisták, ám ezt a helyzetet mindkét fiú másképp éli meg. Míg Ricsi a vízilabdaedzéseken sikert sikerre halmoz és egyre felnőttebbnek, magabiztosabbnak látszik,…",
+   "first_seen": "2026-11-30",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 207. A kegyetlen hajszárító",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "A Szép család hajszárítója elromlik. Szépné Kövér Lajost kéri meg, hogy javítsa meg a készüléket. Lajos többórás megfeszített munkával használhatóvá teszi az öreg szerkezetet,…",
+   "first_seen": "2026-11-30",
+   "type": "sorozat"
+  },
   {
    "title": "Élő népzene XXIX. Országos Táncháztalálkozó - 2. rész",
    "url": "https://nemzetiarchivum.hu/m3/open?series=w4lsxZEgbsOpcHplbmU=",
