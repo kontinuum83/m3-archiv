@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "items": [
+  {
+   "title": "\"Én egy őrült lány vagyok\" - Zalatnay Sarolta műsora",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-R3BuZWpldjB2QnFUa0k5WTNtZEtkNm90NG55WXFJL01GazNQdU5iMEFNdz0",
+   "desc": "A műsorban Zalatnay Sarolta 1978-as, Minden szó egy dal című nagylemezéről készült válogatást láthatnak-hallhatnak nézőink. Közreműködik: Balázs Fecó és a Korál együttes, Somló…",
+   "first_seen": "2026-12-06",
+   "type": "műsor"
+  },
+  {
+   "title": "Pestbeszéd Balázs Elemér",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=UGVzdGJlc3rDqWQ=",
+   "desc": "A Pestbeszéd a város és a benne élő ember különleges viszonyáról szól. Ismert és megismerendő művészek vallanak első szerelmekről, barátságokról, városi kalandokról és mindarról,…",
+   "first_seen": "2026-12-06",
+   "type": "sorozat"
+  },
+  {
+   "title": "Szerelmes földrajz Mesél a folyó (Pitti Katalin)",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=U3plcmVsbWVzIGbDtmxkcmFqeg==",
+   "desc": "Legyen az gyerekkorunk tája vagy otthonunktól távoli menedék, mindenki érez valamely kötődést, hovatartozást, és – esetenként – szerelmet földje iránt. A Szerelmes földrajz hazánk…",
+   "first_seen": "2026-12-06",
+   "type": "sorozat"
+  },
+  {
+   "title": "Macskajáték",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-cmZjQzVzczFFcVJsOG1WSjVlTmJKTjhSYlAwZm9NYnJVZDZIakZSOTdxcz0",
+   "desc": "Orbánné és Csermlényi Viktor szeretik egymást, ám megjelenik a csábító harmadik, Paula, aki minden női varázsát latba vetve láncolja magához a férfit. Ez a szerelmi háromszög csak…",
+   "first_seen": "2026-12-06",
+   "type": "műsor"
+  },
+  {
+   "title": "Égető Eszter 2. rész Háborús tavasz",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4lnZXTFkSBFc3p0ZXI=",
+   "desc": "Az első világháború nem rendíti meg Csomorkányt, Apuska is kinn van a fronton. A Wismayer lányok egyre bizalmasabb viszonyba kerülnek Eszterrel. A frontról hazatérő Józsi hevesen…",
+   "first_seen": "2026-12-06",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 216. A Nomád",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Lassan itt a szilveszter, és a Szép család síelni készül. Természetesen mindenki velük tart, de addig még sok a teendő, és persze ki kell békíteni Rózsikát, Pici nagymamáját és a…",
+   "first_seen": "2026-12-06",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 215. Mégis szép lesz a Karácsony",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Szépéknél nagy a karácsonyi készülődés. Kövér Lajos még a kerti fenyőfát is feldíszíti, igaz, le is esik a létráról. Szépnét mégse Kövér Lajos balesete aggasztja, hanem az, hogy a…",
+   "first_seen": "2026-12-06",
+   "type": "sorozat"
+  },
+  {
+   "title": "Magyar örökség Antall József",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIMO2csO2a3PDqWc=",
+   "desc": "Antall Józsefet, az első szabadon választott miniszterelnököt Magyarország megújulásáért végzett tevékenysége elismeréseként 1996-ban Magyar Örökség díjjal tüntették ki. A…",
+   "first_seen": "2026-12-06",
+   "type": "sorozat"
+  },
+  {
+   "title": "Élő népzene „Sörény lábbal, víg orcával” - 55 éves a Mecsek Táncegyüttes - 2. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4lsxZEgbsOpcHplbmU=",
+   "desc": "A Mecsek Táncegyüttes 2010-ben ünnepelte megalakulásának 55. évfordulóját. Az ez alkalomból rendezett gálaműsorról készített összeállításunk második részét láthatják most.",
+   "first_seen": "2026-12-06",
+   "type": "sorozat"
+  },
+  {
+   "title": "\"Amiről a kövek mesélnek\" - Történelmi városok Kalocsa",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=IkFtaXLFkWwgYSBrw7Z2ZWsgbWVzw6lsbmVrIiAtIFTDtnJ0w6luZWxtaSB2w6Fyb3Nvaw==",
+   "desc": "Kalocsa 1009 óta, Szent István királyunk rendelkezései nyomán egyházi központ. A Duna-Tisza löszös vidékén elterülő, elsősorban mezőgazdasági kultúrájú terület népességének…",
+   "first_seen": "2026-12-06",
+   "type": "sorozat"
+  },
   {
    "title": "Advent Veronában",
    "url": "https://nemzetiarchivum.hu/m3/open?id=M3-MXhsbk5HaU1vL3R0UzlmZXM3eU5wQnVQbXdVNWdiUEVqZmZRSVpDY3dlQT0",
