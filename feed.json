@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
+  {
+   "title": "Zene, táj, város Tata",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=WmVuZSwgdMOhaiwgdsOhcm9z",
+   "desc": "Tata városának zenei és művészeti világát, építészetét mutatja be a műsor.",
+   "first_seen": "2026-12-07",
+   "type": "sorozat"
+  },
+  {
+   "title": "Magyar évszázadok Az államosítás",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIMOpdnN6w6F6YWRvaw==",
+   "desc": "A magyar évszázadok nemzetünk történelmét mutatja be a legfontosabb jogi mozzanatokon és törvényeken keresztül. A mai adásban az államosítás intézményét, annak folyamatát és…",
+   "first_seen": "2026-12-07",
+   "type": "sorozat"
+  },
+  {
+   "title": "Pestbeszéd Péterfy Bori",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=UGVzdGJlc3rDqWQ=",
+   "desc": "A Pestbeszéd a város és a benne élő ember különleges viszonyáról szól. Ismert és megismerendő művészek vallanak első szerelmekről, barátságokról, városi kalandokról és mindarról,…",
+   "first_seen": "2026-12-07",
+   "type": "sorozat"
+  },
+  {
+   "title": "Turistákkal Dániában",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-YVphSTR4eW85SExvZE9IeUtabGRBY2lHVkFaSnRhYU0ya3NNTkdXVE5PWT0",
+   "desc": "Az 1974-ben készült film forgatócsoportja a tájékozódásifutó-világbajnokságra készülő magyar válogatottal indult útnak Dániába. A vb-összefoglaló mellett nézőink megismerkedhetnek…",
+   "first_seen": "2026-12-07",
+   "type": "műsor"
+  },
+  {
+   "title": "Mókatár Lőrincz Miklós: A halkszavú asszony",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TcOza2F0w6Fy",
+   "desc": "Tényleg olyan nagy baj, ha egy titkárnő halk szavú? Az ügyvédi iroda dolgozói kezdetben így gondolják, de hamar megtapasztalják, milyen, ha az alkalmazott veszi át az irányítást...",
+   "first_seen": "2026-12-07",
+   "type": "sorozat"
+  },
+  {
+   "title": "Megáll az idő - Bágya András 80 éves",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-ZjlhUmx2QWx3cWQ3RFArK1JCUUNUVlhmOHhFbE0yTmUyUVpua01MTGc1Zz0",
+   "desc": "Bágya Andrást köszöntjük 80. születésnapja alkalmából. A zeneszerzővel Rapcsányi László beszélget, pályafutásának áttekintését pedig gazdagon illusztrálják az általa szerzett…",
+   "first_seen": "2026-12-07",
+   "type": "műsor"
+  },
+  {
+   "title": "Liszt Ferenc A jövő zenéje",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TGlzenQgRmVyZW5j",
+   "desc": "A weimari években Liszt zeneszerzői munkája is teljesen kibontakozik. Ezzel a munkásságával szaporodnak az ellenségei, ugyanakkor tehetséges fiatal művészek éppen Liszt kedvéért…",
+   "first_seen": "2026-12-07",
+   "type": "sorozat"
+  },
+  {
+   "title": "Szerelem a ládában",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-dkdGRG1ucE1ueE5BREU1bldZQTdUY0NvaXh5NWtmQVl3UnZiR1MxQjRyOD0",
+   "desc": "A felnőtteknek szóló gyermektörténet egy nagy bérház udvarán játszódik. Hőse egy kislány és egy kisfiú. Lírával és humorral átszőtt kalandjaik a felnőttek világa elé tartanak…",
+   "first_seen": "2026-12-07",
+   "type": "műsor"
+  },
+  {
+   "title": "Família Kft. 218. Ponte di Legno 2. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Az olasz síparadicsomban a lehető legjobban mennek a dolgok. Szép Károly barátjával, Lajossal – tudományosan – felfedezi a helyi folklór letaglózó erejű adományát. Viliből…",
+   "first_seen": "2026-12-07",
+   "type": "sorozat"
+  },
+  {
+   "title": "Magyar örökség Haynal Imre",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIMO2csO2a3PDqWc=",
+   "desc": "Haynal Imre Kossuth-díjas belgyógyász professzor előbb Kolozsváron, később Budapesten praktizált. 1944-ben Kolozsváron számos zsidó életét megmentette, ezért Világ Igaza…",
+   "first_seen": "2026-12-07",
+   "type": "sorozat"
+  },
   {
    "title": "Élő népzene „Sörény lábbal, víg orcával” - 55 éves a Mecsek Táncegyüttes - 1. rész",
    "url": "https://nemzetiarchivum.hu/m3/open?series=w4lsxZEgbsOpcHplbmU=",
