@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": [
+  {
+   "title": "A hét műtárgya Délnémet műhely: Betlehemes szekrény",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=QSBow6l0IG3FsXTDoXJneWE=",
+   "desc": "A Magyar Nemzeti Galéria állandó barokk kiállításán látható a XVIII. században készült betlehemes szekrény, amelyben eredetileg olasz betlehemes babákat tároltak.",
+   "first_seen": "2026-12-12",
+   "type": "sorozat"
+  },
+  {
+   "title": "Budapesti Zenei Hetek Bartók Béla: Hegedűverseny",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=QnVkYXBlc3RpIFplbmVpIEhldGVr",
+   "desc": "Az 1968-as Budapesti Zenei Hetek keretében Kovács Dénes Bartók Béla hegedűversenyét adta elő. A Magyar Állami Hangversenyzenekart Ferencsik János vezényelte.",
+   "first_seen": "2026-12-12",
+   "type": "sorozat"
+  },
+  {
+   "title": "Zenés TV Színház Lili",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=WmVuw6lzIFRWIFN6w61uaMOheg==",
+   "desc": "Hervé Lili című művét Az ezred trombitása alcímmel játszották sokáig, s nem véletlenül. A romantikus történet 1815-ben kezdődik: Amelie kisasszony, akit csak Lilinek hívnak,…",
+   "first_seen": "2026-12-12",
+   "type": "sorozat"
+  },
+  {
+   "title": "Néhány első szerelem története",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-MUVNeXdFc0xLUGtvQnhZQnhWUFY5NHl5c2hBL2YyalkxVWJjOUtlYXF0WT0",
+   "desc": "A film hőse maga az író, aki ifjúkorának színhelyeit és első „szerelmeinek” történetét eleveníti fel. A diákok mind ugyanarra vágynak: igazi, beteljesült szerelemre. Csakhogy az…",
+   "first_seen": "2026-12-12",
+   "type": "műsor"
+  },
+  {
+   "title": "Mennyből az angyal - Udvardi Erzsébet karácsonyi festményei",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-OU1qdlFhK0NJUlBlSkhKaUN2dnBpRXJvREtwc0cvUmlLN3pxM3lidkg0MD0",
+   "desc": "Udvardi Erzsébet gyönyörűséges karácsonyi festményeiből készült filmetűd.",
+   "first_seen": "2026-12-12",
+   "type": "műsor"
+  },
+  {
+   "title": "Szeszélyes évszakok 1983. 15.",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=U3plc3rDqWx5ZXMgw6l2c3pha29rIDE5ODMu",
+   "desc": "1981. március 7-én indult a Magyar Televízió és a magyar kabarétörténelem egyik legjelentősebb sorozata, a Szeszélyes évszakok. A szórakoztató műsorfolyam hamar elnyerte a nézők…",
+   "first_seen": "2026-12-12",
+   "type": "sorozat"
+  },
+  {
+   "title": "A zöld torony",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-SzlrYkVkZDZtVFJRa0YwTXpkakZlREM1eGpFaSsyYnFGbUQwZVhQR2lEND0",
+   "desc": "Zsuzsa, Zoltán és Péter gyermekkoruk óta elválaszthatatlan jóbarátok. Abba a korba érkeznek, amikor a barátságot időnként felváltja a szerelem. Osztályukba egy nagyon szép, új…",
+   "first_seen": "2026-12-12",
+   "type": "műsor"
+  },
+  {
+   "title": "Csináljuk a fesztivált! 16/15.",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=Q3NpbsOhbGp1ayBhIGZlc3p0aXbDoWx0IQ==",
+   "desc": "A nagysikerű zenei műsor második évada. Korda György és Harsányi Levente műsorvezetőkhöz immár Balázs Klári is csatlakozik mint a műsor háziasszonya. Újabb dalok versenyeznek, a…",
+   "first_seen": "2026-12-12",
+   "type": "sorozat"
+  },
+  {
+   "title": "Főtér Határátkelő - Kolozsvár",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RsWRdMOpcg==",
+   "desc": "Fedezzük fel együtt a határon túli magyarok lakta városokat is! A mai epizódban Kolozsvár és környéke lát vendégül bennünket, ahol megtanulhatunk mazsolás csirkebecsinált levest,…",
+   "first_seen": "2026-12-12",
+   "type": "sorozat"
+  },
+  {
+   "title": "Kerekek és lépések Indulás a Sárközbe",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=S2VyZWtlayDDqXMgbMOpcMOpc2Vr",
+   "desc": "Zengővárkonyi, keselyűsi, gemenci látogatás után kerékpárral indulunk Szekszárdról a Sárközbe. Őcsény, Decs az útvonal.",
+   "first_seen": "2026-12-12",
+   "type": "sorozat"
+  },
   {
    "title": "Szerelmes földrajz Választott világom (Szegedtől Székelyföldig) - Kubinyi Anna textilművész",
    "url": "https://nemzetiarchivum.hu/m3/open?series=U3plcmVsbWVzIGbDtmxkcmFqeg==",
