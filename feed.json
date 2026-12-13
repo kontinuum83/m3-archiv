@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "items": [
+  {
+   "title": "retrock Balázs Fecó",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=cmV0cm9jaw==",
+   "desc": "A Korál együttes a Homok a szélben című dalt adja elő.",
+   "first_seen": "2026-12-13",
+   "type": "sorozat"
+  },
+  {
+   "title": "Pestbeszéd Reith András és Paulinyi Gergely",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=UGVzdGJlc3rDqWQ=",
+   "desc": "A Pestbeszéd a város és a benne élő ember különleges viszonyáról szól. Ismert és megismerendő művészek vallanak első szerelmekről, barátságokról, városi kalandokról és mindarról,…",
+   "first_seen": "2026-12-13",
+   "type": "sorozat"
+  },
+  {
+   "title": "Kincsestár Páger Antal",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=S2luY3Nlc3TDoXI=",
+   "desc": "A Kincsestár mai adásában Páger Antalra emlékezünk filmbejátszások, illetve lánya és kollégái segítségével.",
+   "first_seen": "2026-12-13",
+   "type": "sorozat"
+  },
+  {
+   "title": "Égető Eszter 3. rész Lajosfalvi paradicsom",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4lnZXTFkSBFc3p0ZXI=",
+   "desc": "Eszter és Józsi Lajosfalvára költöznek. Józsi beindítja apja volt patikáját. Megszületik első gyermekük, József. Megismerkednek az új orvossal, Szirmayval. Vidéki magányukban alig…",
+   "first_seen": "2026-12-13",
+   "type": "sorozat"
+  },
+  {
+   "title": "Hárman a padon",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-RWVUajByQ1RoVGVURnlTcFRWZ2NCVXBNVTJiMDk4K1FZVVZhRVc2SXN6RT0",
+   "desc": "Két öregúr és egy nyugdíjas óvónő délutánonként az új lakónegyed kis parkjának padján találkozik. Otthon feleslegessé váltak, családjukban is magányosak. Egymásban találnak…",
+   "first_seen": "2026-12-13",
+   "type": "műsor"
+  },
+  {
+   "title": "Família Kft. 226. Csibi túl rendes!",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Mónika el akarja hagyni Csibit, mert túl rendes, túl szerelmes és mindig azt teszi, amit kér tőle. Misinek is pont ez a problémája szerelmével. Ágica ezt nem hagyhatja annyiban,…",
+   "first_seen": "2026-12-13",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 225. Az élet értelme",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Szépnét az osztályfőnök váratlanul behívatja az iskolába. Vajon mit művelt Misi? Amíg Szépné ezen idegeskedik, Mónika szórakoztatja azzal, hogy Csibi, akit újra kineveztek…",
+   "first_seen": "2026-12-13",
+   "type": "sorozat"
+  },
+  {
+   "title": "Magyar örökség Simonyi Károly",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIMO2csO2a3PDqWc=",
+   "desc": "Simonyi Károly Állami és Kossuth-díjas mérnök, fizikus, tudománytörténész, a Műegyetem legendás hírű professzora. Simonyit átlagon felüli társadalmi érzékenység, kritikus…",
+   "first_seen": "2026-12-13",
+   "type": "sorozat"
+  },
+  {
+   "title": "Élő népzene A mérai Csűrös zenekar",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4lsxZEgbsOpcHplbmU=",
+   "desc": "A mérai Csűrös zenekar tagjai gyermekkorukban itatódtak át a zene szeretetével. Hangszeren játszani is magától értetődő módon tanultak meg. A mai adásban a Csűrös zenekar mellett…",
+   "first_seen": "2026-12-13",
+   "type": "sorozat"
+  },
+  {
+   "title": "Élő népzene 25 éves a Bogáncs Néptáncegyüttes",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4lsxZEgbsOpcHplbmU=",
+   "desc": "A kolozsvári Bogáncs Néptáncegyüttes Erdély legrégebbi folyamatosan működő gyermek- és ifjúsági néptáncegyüttese. Mára 4 különböző korosztály műveli az együttesben a néptáncot, és…",
+   "first_seen": "2026-12-13",
+   "type": "sorozat"
+  },
   {
    "title": "A hét műtárgya Délnémet műhely: Betlehemes szekrény",
    "url": "https://nemzetiarchivum.hu/m3/open?series=QSBow6l0IG3FsXTDoXJneWE=",
