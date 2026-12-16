@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
+  {
+   "title": "Váci utcán...- Húsz perc Korda Györggyel",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-SmxvMlhYNitoTXEzTExaZWZWMml3WFFubjJXSUYzMHdHRUpBcnRYUHhRND0",
+   "desc": "Különleges, szinte op-art hatású trükkökkel teli showműsor 1970-ből, amelyben Korda Györgyön kívül Késmárky Marika, Pálos Zsuzsa és a Vári ikrek is fellépnek.",
+   "first_seen": "2026-12-16",
+   "type": "műsor"
+  },
+  {
+   "title": "Magyarország 2000 Dr. Bereczky Zsolt",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyb3JzesOhZyAyMDAw",
+   "desc": "Dr. Bereczky Zsolt békéscsabai háziorvos beszél családjáról, hivatásáról, életfilozófiájáról. Nemcsak szívvel-lélekkel gyógyítja betegeit, de szépirodalmi könyvet is írt.",
+   "first_seen": "2026-12-16",
+   "type": "sorozat"
+  },
+  {
+   "title": "Lyukasóra 217. rész Mészöly Dezső műsora",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=THl1a2Fzw7NyYQ==",
+   "desc": "A Duna Televízió stúdiójában a 2010-es év búcsúztatására jönnek össze a Lyukasóra irodalomrajongó barátai, hogy játsszanak, és megörvendeztessék egymást választott kedvenc…",
+   "first_seen": "2026-12-16",
+   "type": "sorozat"
+  },
+  {
+   "title": "Belépés csak nótaszóval",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-ajgvYVh4b2Z1QzZKSSthN3QxR2lvTlBRV3pERHQ1aXBPdlpiZmh4U0RJZz0",
+   "desc": "Az 1969-ben készült műsorban mai is kedvelt dalokat hallhatnak-láthatnak Madarász Katalin, Aradszky László, Puskás Sándor, Jákó Vera, Mozsár Imre és Ambrus Kyri előadásában.",
+   "first_seen": "2026-12-16",
+   "type": "műsor"
+  },
+  {
+   "title": "Csongor és Tünde 2. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=Q3NvbmdvciDDqXMgVMO8bmRl",
+   "desc": "Csongor és Tünde mitologikus történetét Vörösmarty Mihály legendásan vetette papírra, a drámai költemény különleges műfajában. A filozofikus mese nemcsak a boldogságkeresés, a…",
+   "first_seen": "2026-12-16",
+   "type": "sorozat"
+  },
+  {
+   "title": "Csongor és Tünde 1. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=Q3NvbmdvciDDqXMgVMO8bmRl",
+   "desc": "Csongor és Tünde mitologikus történetét Vörösmarty Mihály legendásan vetette papírra, a drámai költemény különleges műfajában. A filozofikus mese nemcsak a boldogságkeresés, a…",
+   "first_seen": "2026-12-16",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 231. Nem adom a lányom",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Hazaérkezvén külföldről, látogatóba érkezik a Szép családhoz Péter, a síoktató, akivel Kriszta Olaszországban ismerkedett meg. A fiatalember jól érzi magát, főként Kriszta miatt.…",
+   "first_seen": "2026-12-16",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 232. Alföldi és társa",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Alföldi teljesen maga alá kerül, elmegy a kedve mindentől, teljesen értelmetlennek tartja addigi munkáját, mert egyetlen reluxát sem tud eladni. Úgy érzi, eljárt fölötte az idő.…",
+   "first_seen": "2026-12-16",
+   "type": "sorozat"
+  },
+  {
+   "title": "Gyógyító esték Még egyszer a kincsről...",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=R3nDs2d5w610w7MgZXN0w6lr",
+   "desc": "Vitray Tamás a hazai gyógyfürdőket és szolgáltatásaikat mutatja be négyrészes sorozatában, miközben népszerű énekesek és előadóművészek szórakoztatják a nézőket. A mai adásban…",
+   "first_seen": "2026-12-16",
+   "type": "sorozat"
+  },
+  {
+   "title": "Magyar örökség Scheiber Sándor",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIMO2csO2a3PDqWc=",
+   "desc": "Scheiber Sándor főrabbi, nyelvész, irodalomtörténész, a nyelvtudományok doktora, a neológ zsidóság egyik kiemelkedő alakja. Schweitzer József főrabbi úgy jellemzi, mint aki…",
+   "first_seen": "2026-12-16",
+   "type": "sorozat"
+  },
   {
    "title": "Balázs Elemér 40. születésnapi koncertje Pintér Zoltán Trió, Trió Midnight",
    "url": "https://nemzetiarchivum.hu/m3/open?series=QmFsw6F6cyBFbGVtw6lyIDQwLiBzesO8bGV0w6lzbmFwaSBrb25jZXJ0amU=",
