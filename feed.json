@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "items": [
+  {
+   "title": "Tűzvonalban Zuhanás",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=VMWxenZvbmFsYmFu",
+   "desc": "Bordás biztonságba helyezi Denise-t Kende Kriszta segítségével; a lány hollétéről csak Alter tud. Egy haláleset miatt a Vám- és Pénzügyőrség egy Papa gúnynevet viselő orgazda után…",
+   "first_seen": "2026-12-17",
+   "type": "sorozat"
+  },
+  {
+   "title": "Vendégek",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-bzRISG44N244ekxFNnhVNnI0Q0Y4UkpuemNrNGxhNjhCajF5RG5wb3U1dz0",
+   "desc": "1902-ben a gyermektelen Vécsey János és felesége Szatmáry Borbála alapítványt létesített árva gyermekek felnevelésére, iskoláztatására és kiházasítására. A gyermekeket szüleik az…",
+   "first_seen": "2026-12-17",
+   "type": "műsor"
+  },
+  {
+   "title": "Vers mindenkinek Zelk Zoltán: Aki bejárta a világot",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=VmVycyBtaW5kZW5raW5law==",
+   "desc": "Zelk Zoltán: Aki bejárta a világot című versét Gáti Oszkár adja elő.",
+   "first_seen": "2026-12-17",
+   "type": "sorozat"
+  },
+  {
+   "title": "Koldus Napóleon - Móricz Zsigmond elbeszélése",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-dFh0ZXFIdU8xRUE0S3ZDVFlLTG92bnRHUDgzSERUSU1XQ2g2YlFuN1BLbz0",
+   "desc": "A Móricz Zsigmond írásából készült kisfilm története 1932-ben játszódik. Az író Leányfalun él családjával, mikor egy nap kéregető hadirokkant koldus állít be hozzájuk. A családfő…",
+   "first_seen": "2026-12-17",
+   "type": "műsor"
+  },
+  {
+   "title": "A Szórád-ház 3. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=QSBTesOzcsOhZC1ow6F6",
+   "desc": "Géza megnyeri az önkormányzat pályázatán Tóni családjának régi tulajdonát, a Zöld Hordót. Uzsorásoktól vesz fel kölcsönt, aminek fejében mindenét zálogba bocsátja. Számításai nem…",
+   "first_seen": "2026-12-17",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 234. Az én Károlyom",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Ágica rajong Károlyért, amióta igazgató lett. Károly viszont ingerülten jön haza, feszült, ideges, szorong, mert az intézetben az alkalmazottak nem dolgoznak rendesen. Végre a…",
+   "first_seen": "2026-12-17",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 233. A könyvbarát barát",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Kövér Lajos születésnapja alkalmából Szépéknél ünnepi vacsora készül. Ricsi, Misi és Vili vállalja a szakács szerepét. Vili a Magyar Értelmező Kéziszótárt ajándékozza édesapjának.…",
+   "first_seen": "2026-12-17",
+   "type": "sorozat"
+  },
+  {
+   "title": "Magyar örökség Turczel Lajos",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIMO2csO2a3PDqWc=",
+   "desc": "A Pozsonyban élő irodalomtörténészt, a csehszlovákiai magyar irodalom kutatóját, Turczel Lajost 1998-ban Magyar Örökség díjjal tüntették ki. A díjjal a felvidéki magyarság…",
+   "first_seen": "2026-12-17",
+   "type": "sorozat"
+  },
+  {
+   "title": "Magyar retro 2010.02.18-i adás",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIHJldHJv",
+   "desc": "Válogatás az utóbbi évtizedek legjobb magyar könnyűzenéiből.",
+   "first_seen": "2026-12-17",
+   "type": "sorozat"
+  },
+  {
+   "title": "Azok a csodálatos állatok A kinkaju és az urzon",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=QXpvayBhIGNzb2TDoWxhdG9zIMOhbGxhdG9r",
+   "desc": "A műsor az állatok világa iránt érdeklődőknek szerez örömet. A mai adásban a Dél-Amerikában élő kinkajout mutatjuk be, melyet háziállatként is tartanak, valamint egy másik fán élő…",
+   "first_seen": "2026-12-17",
+   "type": "sorozat"
+  },
   {
    "title": "Váci utcán...- Húsz perc Korda Györggyel",
    "url": "https://nemzetiarchivum.hu/m3/open?id=M3-bWdsVUtpaktYclhsdEM4dzZqemc3RHQ2VHgzV0M1YnQvVFRtVWJRQzNxZz0",
