@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
+  {
+   "title": "retrock Karthago",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=cmV0cm9jaw==",
+   "desc": "A Karthago együttes előadja A pénz és A fények, a hangok, az árnyak című dalait 1980-ban.",
+   "first_seen": "2026-12-20",
+   "type": "sorozat"
+  },
+  {
+   "title": "Don Carlos",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-U3FtbGp0R1ZraVhjTkRjWUJXWHVlK096SlNNeUpzV2dCa2tHMnVBRDBoTT0",
+   "desc": "Schiller klasszikus drámájában – amelynek történetét később Verdi operai feldolgozása még népszerűbbé tette – Don Carlos trónörökös plátóian szerelmes apja, II. Fülöp spanyol…",
+   "first_seen": "2026-12-20",
+   "type": "műsor"
+  },
+  {
+   "title": "Pestbeszéd Török András",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=UGVzdGJlc3rDqWQ=",
+   "desc": "A Pestbeszéd a város és a benne élő ember különleges viszonyáról szól. Ismert és megismerendő művészek vallanak első szerelmekről, barátságokról, városi kalandokról és mindarról,…",
+   "first_seen": "2026-12-20",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 236. A hős",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Áginak kellemetlen kalandban van része, zaklatják az ABC-ben. Károly rögtön kijelenti, móresre tanította volna a fickókat, ha ott lett volna. A család kétkedve fogadja ezt a…",
+   "first_seen": "2026-12-20",
+   "type": "sorozat"
+  },
+  {
+   "title": "Égető Eszter 4. rész Angyalharag",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4lnZXTFkSBFc3p0ZXI=",
+   "desc": "Józsi Szegháton házat épített. Megszületik Lőrinc. Józsi a tanya árából vállalkozásokba kezd, melyek sorra csődbe jutnak, majd eladja az új házat a család feje fölül. Eszter…",
+   "first_seen": "2026-12-20",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 235. A megkerült jobbláb esete",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Péter a Szép családnál vendégeskedik, ami előre nem látható bonyodalmakkal jár. Ági elhatározza, hogy belőle nem lesz házsártos anyós. Nagymamával versenyezve igyekszik a fiú…",
+   "first_seen": "2026-12-20",
+   "type": "sorozat"
+  },
+  {
+   "title": "Magyar örökség Kecskési Tollas Tibor",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIMO2csO2a3PDqWc=",
+   "desc": "Kecskési Tollas Tibor költő, a Nemzetőr főszerkesztője, a Gloria victis 1948-49 és a Gloria victis 1956 című antológiák szerkesztője, a magyar emigráció kiemelkedő képviselője.…",
+   "first_seen": "2026-12-20",
+   "type": "sorozat"
+  },
+  {
+   "title": "Élő népzene IV.Mundruc népfocitorna",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4lsxZEgbsOpcHplbmU=",
+   "desc": "2010-ben, immáron negyedik alkalommal rendezték meg a Mundruc-népfocitornát, ahol évről évre bebizonyosodik, hogy a népzenészek nemcsak hangszereikkel bánnak virtuóz módon, hanem…",
+   "first_seen": "2026-12-20",
+   "type": "sorozat"
+  },
+  {
+   "title": "Élő népzene Zoboraljai lakodalmi szokások",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4lsxZEgbsOpcHplbmU=",
+   "desc": "A mai adásban a zoboraljai lakodalmi szokásokkal ismerkedhetünk meg, a jegyváltástól kezdve, a bokrétakötésen és a dunna kikérésen át, egészen a szülői háztól való búcsúig.",
+   "first_seen": "2026-12-20",
+   "type": "sorozat"
+  },
+  {
+   "title": "\"Amiről a kövek mesélnek\" - Történelmi városok Eger",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=IkFtaXLFkWwgYSBrw7Z2ZWsgbWVzw6lsbmVrIiAtIFTDtnJ0w6luZWxtaSB2w6Fyb3Nvaw==",
+   "desc": "Egerről ma már legtöbbünknek az 1552-es szeptemberi várostrom jut az eszébe, és ez így rendben is van: ezek a „kövek\" nemcsak a városnak, de az egész nemzetnek fontos üzenetet…",
+   "first_seen": "2026-12-20",
+   "type": "sorozat"
+  },
   {
    "title": "Könyveskép Nem történik semmi",
    "url": "https://nemzetiarchivum.hu/m3/open?series=S8O2bnl2ZXNrw6lw",
