@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
+  {
+   "title": "Zene, táj, város Nyírség",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=WmVuZSwgdMOhaiwgdsOhcm9z",
+   "desc": "A Nyírség városainak és tájainak világába kalauzolja nézőinket műsorunk. Megidézzük az országrész gazdag zenei kultúrájának múltját és jelenét, ahol hagyomány és élő közösségi…",
+   "first_seen": "2026-12-21",
+   "type": "sorozat"
+  },
+  {
+   "title": "Pestbeszéd Závada Pál",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=UGVzdGJlc3rDqWQ=",
+   "desc": "A Pestbeszéd a város és a benne élő ember különleges viszonyáról szól. Ismert és megismerendő művészek vallanak első szerelmekről, barátságokról, városi kalandokról és mindarról,…",
+   "first_seen": "2026-12-21",
+   "type": "sorozat"
+  },
+  {
+   "title": "Csatarendet tartani",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-TndQYXJCeWV3em1EZk5iZkFiWCs1VlJYcXQxdVR1QUgrUWM3YkxiUGpjND0",
+   "desc": "A sakk nagyon régi, kedvelt foglalatosság volt, mindig többnek tartották puszta játéknál és a legnemesebb szellemi időtöltések közé sorolták. Az 1975-ben készült kisfilmben a…",
+   "first_seen": "2026-12-21",
+   "type": "műsor"
+  },
+  {
+   "title": "Töredékek Szerzetesrendek a középkori Magyarországon",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=VMO2cmVkw6lrZWs=",
+   "desc": "A Töredékek sorozat a magyar művelődés történetén keresztül mutatja be nemzetünk képzőművészeti hagyatékát és történelmét. A mai adásban a középkori szerzetesrendek építészetét és…",
+   "first_seen": "2026-12-21",
+   "type": "sorozat"
+  },
+  {
+   "title": "A senki karácsonya",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-cWVUOFgvRW1CWVlETWxWdFIwSTRkUXBEVnBBS240NGxVcDhzZDl1QnQyOD0",
+   "desc": "Csomós Mihály alkalmi munkás lopás vádjával bíróság elé kerül. A tárgyalás során kiderül, hogy a bűntettet nem követte el: újabb és újabb mesékkel áll elő, hogy hová tette a…",
+   "first_seen": "2026-12-21",
+   "type": "műsor"
+  },
+  {
+   "title": "Szülőföldem Szülőföldjeink - Bemutatja Lázár Ervin és Vathy Zsuzsa",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=U3rDvGzFkWbDtmxkZW0=",
+   "desc": "Lázár Ervin és felesége vallanak a szülőföldről.",
+   "first_seen": "2026-12-21",
+   "type": "sorozat"
+  },
+  {
+   "title": "Liszt Ferenc Remények és lemondások",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TGlzenQgRmVyZW5j",
+   "desc": "Liszt elhagyja Weimart, és Rómába utazik az ott élő Carolyne-hoz. Házasságuk utolsó reményei is szertefoszlanak. Újabb tragédia éri a zeneszerzőt: meghal Blandine lánya. Eközben…",
+   "first_seen": "2026-12-21",
+   "type": "sorozat"
+  },
+  {
+   "title": "Mikkamakka, gyere haza!",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-NnNzQTFsWHErRHlBZHZNYjRSdHBJb3dRaFhJR0l4ZnpWUndLN0FqOFF4MD0",
+   "desc": "A Négyszögletű Kerek Erdő lakóinak jókedvét Kisfejű Nagyfejű Zordonbordon sérelmezi, majd a pomogácsok támadásával ijesztgeti őket. Meg is védené őket, amennyiben átadják neki…",
+   "first_seen": "2026-12-21",
+   "type": "műsor"
+  },
+  {
+   "title": "Família Kft. 237. Ígéret szép szó",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Károly növénytani kutatóintézetéhez átcsoportosítanak egy lepusztult kisállattenyésztő telepet. Károly tajtékzik a dühtől, próbál Lajostól segítséget kérni, de barátja éppen…",
+   "first_seen": "2026-12-21",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 238. Vili, a nyerő",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Lajos és Hajnalka feldúltan érkeznek meg Szépékhez: Vili szőrén-szálán eltűnt. Kiderül, hogy Kriszta sem aludt otthon. Nem kell különösebb képzelőerő ahhoz, hogy az ember…",
+   "first_seen": "2026-12-21",
+   "type": "sorozat"
+  },
   {
    "title": "Arany fának arany ága",
    "url": "https://nemzetiarchivum.hu/m3/open?id=M3-T3FXUVo1RUY1MUpCWUZYMGxKUmdCSE1LaDNGL1FLYVlOVUpFbi8wNnEzND0",
