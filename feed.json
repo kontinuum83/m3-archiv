@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "title": "Andersen álmok Bodza anyóka",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=QW5kZXJzZW4gw6FsbW9r",
+   "desc": "Nincs a kerek világon senki, aki olyan gyönyörű meséket mond, mint Ole Luköie. Estefelé édes tejet permetez a gyerekek szemébe, hogy a kicsinyek összehunyorítsák a szemüket, és ne…",
+   "first_seen": "2026-12-24",
+   "type": "sorozat"
+  },
+  {
+   "title": "Zenés esték Csendes éj - Gálaest az Erkel Színházból",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=WmVuw6lzIGVzdMOpaw==",
+   "desc": "Decemberben mindenki ünnepi hangulatba kerül. A gyerekek éneke angyalok kórusára emlékeztet, a csengettyűk hangja a száncsengőre. Érzékenyebbek vagyunk a szép muzsikára, dalra,…",
+   "first_seen": "2026-12-24",
+   "type": "sorozat"
+  },
+  {
+   "title": "Köszönöm Uram, hogy hívtál...",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-Q3VVdEhnNDBmeTk0OUNaa0RFc2lJcVZKeVJNY2JJS3RVR3BvdlNJR1JIND0",
+   "desc": "Wagner Viktória 1935-ben tett szerzetesi fogadalmat a Szociális Testvérek Társaságában és az emberekről való gondoskodásnak szentelte életét. Mély hite mindenkor átsegítette a…",
+   "first_seen": "2026-12-24",
+   "type": "műsor"
+  },
+  {
+   "title": "Irodalmi képeskönyv Karácsonyi ének",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=SXJvZGFsbWkga8OpcGVza8O2bnl2",
+   "desc": "Scrooge harácsoló, kapzsi vénember, aki semmi más értéket nem ismer az életben, csak a pénzt. Karácsonyeste szellemek jelennek meg neki, akik rámutatnak üres és lélektelen…",
+   "first_seen": "2026-12-24",
+   "type": "sorozat"
+  },
+  {
+   "title": "Abigél IV. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=QWJpZ8OpbA==",
+   "desc": "Gina szerelme, Kuncz főhadnagy titokban megjelenik az intézetnél, és közli a lánnyal, hogy megszökteti édesapjához. Gina nem ismeri fel a jóképű katona valós szándékait,…",
+   "first_seen": "2026-12-24",
+   "type": "sorozat"
+  },
+  {
+   "title": "Ábel az országban II. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4FiZWwgYXogb3JzesOhZ2Jhbg==",
+   "desc": "A Hargita nagy, lírai kalandja után Ábelt a nagyvárosba, Kolozsvárra vezérli sorsa. Itt egy másik világ másfajta helyzeteihez kell a székely észjárás: egy vándorkuruzsló-fogász…",
+   "first_seen": "2026-12-24",
+   "type": "sorozat"
+  },
+  {
+   "title": "Magyar örökség Kányádi Sándor",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIMO2csO2a3PDqWc=",
+   "desc": "Kányádi Sándor Kossuth-díjas költőt az erdélyiség költői megjelenítéséért 1998-ban Magyar Örökség díjjal tüntették ki. Bár eredetileg tanárnak készült, életét végül az irodalmi…",
+   "first_seen": "2026-12-24",
+   "type": "sorozat"
+  },
+  {
+   "title": "Ábel az országban I. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4FiZWwgYXogb3JzesOhZ2Jhbg==",
+   "desc": "A Hargita nagy, lírai kalandja után Ábelt a nagyvárosba, Kolozsvárra vezérli sorsa. Itt egy másik világ másfajta helyzeteihez kell a székely észjárás: egy vándorkuruzsló-fogász…",
+   "first_seen": "2026-12-24",
+   "type": "sorozat"
+  },
+  {
+   "title": "Magyar retro 2010.02.25-i adás",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIHJldHJv",
+   "desc": "Válogatás az utóbbi évtizedek legjobb magyar könnyűzenéiből.",
+   "first_seen": "2026-12-24",
+   "type": "sorozat"
+  },
+  {
+   "title": "Ismeretlen ismerősök Karácsonyi történetek",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=SXNtZXJldGxlbiBpc21lcsWRc8O2aw==",
+   "desc": "Az Ismeretlen ismerősök régi és újabb karácsonyokról mesélnek a műsor karácsonyi különkiadásában. Akik mesélnek: Geszti Péter, Varnus Xavér, Ernyei Béla, Béres Alexandra, Liptai…",
+   "first_seen": "2026-12-24",
+   "type": "sorozat"
+  },
   {
    "title": "Ebédeljen nálunk Randevú a Kéhlinél",
    "url": "https://nemzetiarchivum.hu/m3/open?series=RWLDqWRlbGplbiBuw6FsdW5r",
