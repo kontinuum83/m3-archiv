@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
+  {
+   "title": "Hosszú még az út ... - Máté Péter műsora",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-RHB0bzdZVjlSNTRFb2E4cmNycXBnMHJZcWRvWllpY1dwWEIwMG4rcFF3Yz0",
+   "desc": "Máté Péter magyar és világslágereket énekel.",
+   "first_seen": "2026-12-27",
+   "type": "műsor"
+  },
+  {
+   "title": "Szerelem",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-Z2doMzBReDgzemtkQUNCSEtOMFJiYlR3Wk9kYzlWU1ptZlN3QmM0Um1RRT0",
+   "desc": "Szalay nyugalmazott mérnök kispolgári családjában három hajadon leány él. Mindhárman vérmérsékletük és szeszélyeik szerint keresik az igazi szerelmet, és persze a házasság…",
+   "first_seen": "2026-12-27",
+   "type": "műsor"
+  },
+  {
+   "title": "Égető Eszter 5. rész Tanyai internátus",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4lnZXTFkSBFc3p0ZXI=",
+   "desc": "Szilágyi tanár úr egy tanyasi gyerekeknek szánt internátust szeretne felállítani. Eszter, gyermekei és apuska lelkesen támogatják, de Józsi, a férje ellene van. Apuska…",
+   "first_seen": "2026-12-27",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 241. Éjszakai ügyelet",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Ádám az utolsó félévét tölti az egyetemen. Végre elérhető közelségbe kerül a diploma. Addig viszont néhány feladatot még meg kell oldania. Életében először éjszakai ügyeletre…",
+   "first_seen": "2026-12-27",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 242. A hárpia",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Kriszta újabb érdekes újságírói feladatot kap. Ezúttal egy horrorfilmről kell kritikát írnia, ám nincsen elragadtatva a feladattól, mert nem szereti a rémfilmeket. Ráadásul a…",
+   "first_seen": "2026-12-27",
+   "type": "sorozat"
+  },
+  {
+   "title": "Magyar örökség Erdélyi Zsuzsanna",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIMO2csO2a3PDqWc=",
+   "desc": "Erdélyi Zsuzsanna Kossuth-díjas néprajztudós, folklorista. 1968-ban kezdte el gyűjteni és kutatni az archaikus népi imádságokat: ennek eredményeképp a népköltészet új műfajjal…",
+   "first_seen": "2026-12-27",
+   "type": "sorozat"
+  },
+  {
+   "title": "Élő népzene Diplomakoncert a Zeneakadémián",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4lsxZEgbsOpcHplbmU=",
+   "desc": "2010 májusában a Zeneakadémia patinás nagytermében tartott 3 napos diplomakoncertet a Liszt Ferenc Zeneművészeti Egyetem Népzene Tanszéke. A hangszeres és énekes előadók nemcsak…",
+   "first_seen": "2026-12-27",
+   "type": "sorozat"
+  },
+  {
+   "title": "\"Amiről a kövek mesélnek\" - Történelmi városok Eger Polgárváros",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=IkFtaXLFkWwgYSBrw7Z2ZWsgbWVzw6lsbmVrIiAtIFTDtnJ0w6luZWxtaSB2w6Fyb3Nvaw==",
+   "desc": "Eger urbanisztikai tagolódásának történelmi okai is vannak: a vár alatti tér, amely a mai Polgárváros elnevezést birtokolja, az erődítmény felépítése óta lakott terület volt, és…",
+   "first_seen": "2026-12-27",
+   "type": "sorozat"
+  },
+  {
+   "title": "Élő népzene Bürkös zenekar",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=w4lsxZEgbsOpcHplbmU=",
+   "desc": "A mai adásban a Bürkös zenekarral ismerkedhetünk meg - a névválasztáson túl sok egyéb érdekességet is megtudhatunk a zenekarról és tagjairól, és természetesen számos nótát is…",
+   "first_seen": "2026-12-27",
+   "type": "sorozat"
+  },
   {
    "title": "Zenés TV Színház Donizetti: A csengő",
    "url": "https://nemzetiarchivum.hu/m3/open?series=WmVuw6lzIFRWIFN6w61uaMOheg==",
@@ -227,7 +290,7 @@
   },
   {
    "title": "Pestbeszéd Tasnádi István",
-   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-VEZtY090Qk01L3A2VmF1bmJRSkVvMUNmVzcxd09ZUmRZM0FIZU1JSEx2QT0",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=UGVzdGJlc3rDqWQ=",
    "desc": "A Pestbeszéd a város és a benne élő ember különleges viszonyáról szól. Ismert és megismerendő művészek vallanak első szerelmekről, barátságokról, városi kalandokról és mindarról,…",
    "first_seen": "2026-12-22",
    "type": "műsor"
