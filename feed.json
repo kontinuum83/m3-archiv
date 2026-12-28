@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
+  {
+   "title": "Zene, táj, város Gödöllő",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=WmVuZSwgdMOhaiwgdsOhcm9z",
+   "desc": "Gödöllő múltja és jelene egyaránt izgalmas értékeket őriz. A város és környéke versek, interjúk, festmények és nevezetességek segítségével tárul elénk.",
+   "first_seen": "2026-12-28",
+   "type": "sorozat"
+  },
+  {
+   "title": "Töredékek Középkori váraink",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=VMO2cmVkw6lrZWs=",
+   "desc": "A Töredékek sorozat a magyar művelődés történetén keresztül mutatja be nemzetünk képzőművészeti hagyatékát és történelmét. A mai adásban középkori várainkról, azon belól is…",
+   "first_seen": "2026-12-28",
+   "type": "sorozat"
+  },
+  {
+   "title": "Pestbeszéd Forgács Kristóf",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=UGVzdGJlc3rDqWQ=",
+   "desc": "A Pestbeszéd a város és a benne élő ember különleges viszonyáról szól. Ismert és megismerendő művészek vallanak első szerelmekről, barátságokról, városi kalandokról és mindarról,…",
+   "first_seen": "2026-12-28",
+   "type": "sorozat"
+  },
+  {
+   "title": "Hajnali komédia",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-QkpVY3JKWFA1NVM2NytFV0lWSDJPd1hreHFHQW9EcFlGeDdJN3ZBT25WND0",
+   "desc": "A jámbor Jo Mulligan egy este elveszíti a fejét, és nőt visz fel a szobájába. Hajnalban aztán pánikszerűen próbálja kitessékelni a hölgyeményt, nehogy a szigorú erkölcsű főbérlő…",
+   "first_seen": "2026-12-28",
+   "type": "műsor"
+  },
+  {
+   "title": "A kosár meg a labda",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-ZEpWVHAzMVBkN0tjWjVhQS9sMUhEcTU5c2IzRE5RbTFoTmQ4TUtHTS8wcz0",
+   "desc": "A kosárlabda története 1891-ig nyúlik vissza, amikor egy kanadai tanár, James Naismith kitalálta, hogy tanítványai labdákat dobáljanak egy 3,05 méterre rögzített kosárba. A zenés…",
+   "first_seen": "2026-12-28",
+   "type": "műsor"
+  },
+  {
+   "title": "Pygmalion",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-alZ2L0E3d0hudjdHVk81Vy95U0JCTkt4K2o2SUNLZGdJYmc1ZkpGaThTND0",
+   "desc": "Henry Higgins nyelvtudós fogadást köt Pickering ezredessel, hogy Lizából, az egyszerű, szegény virágáruslányból hat hónap alatt úrinőt farag. Liza beköltözik a professzorhoz, s…",
+   "first_seen": "2026-12-28",
+   "type": "műsor"
+  },
+  {
+   "title": "Liszt Ferenc Isten muzsikusa",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TGlzenQgRmVyZW5j",
+   "desc": "Liszt Ferenc hatvanas éveiben kolostorba vonul, ahol egyre inkább az egyházi zene megújításának gondolata foglalkoztatja. A világi élet vonzerejének azonban nem tud ellenállni,…",
+   "first_seen": "2026-12-28",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 244. Még mindig",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "A Szép házaspár a házassági évfordulójuk megünneplésére készül. Ági boldog, már reggel megtalálja Károly ajándékát. Hiába, nem minden nő dicsekedhet ilyen figyelmes férjjel.…",
+   "first_seen": "2026-12-28",
+   "type": "sorozat"
+  },
+  {
+   "title": "Magyar örökség Egry József",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TWFneWFyIMO2csO2a3PDqWc=",
+   "desc": "Egry József festőművész szegény napszámos szülők gyermeke volt. Gyötrelmes utat kellett végigjárnia, hogy festői ambícióit megvalósíthassa. Mindvégig a szó legnemesebb értelmében…",
+   "first_seen": "2026-12-28",
+   "type": "sorozat"
+  },
+  {
+   "title": "Família Kft. 243. A szumósok",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RmFtw61saWEgS2Z0Lg==",
+   "desc": "Misi szumóbirkózó szeretne lenni. Csibit épp lefokozzák, így rá is ér, és vállalja az edzőpartnerséget. Miután a család kigyógyítja Misit ebből a hóbortból, máris jön a következő,…",
+   "first_seen": "2026-12-28",
+   "type": "sorozat"
+  },
   {
    "title": "Hosszú még az út ... - Máté Péter műsora",
    "url": "https://nemzetiarchivum.hu/m3/open?id=M3-ejZCK0o3YWtUbWJoMmYvWjZkZzl5WFliVytHMXQ5dG1hZU12Z2NpYnNLST0",
