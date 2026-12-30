@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "title": "Kávéházban... - szilveszteri nótázás",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-V1BFS2ZMTkNFQUUyVEd1T2h2Y2tvelY3alFRYVZTSmZWSVpZYW15enFFcz0",
+   "desc": "A Magyar Televízió 1995-ben készített szilveszteri műsorában Kalocsai Zsuzsa, Kosáry Judit, Póka Éva, Csere László, Farkas Bálint, Lovay László, Maros Gábor és Déki Lakatos Sándor…",
+   "first_seen": "2026-12-30",
+   "type": "műsor"
+  },
+  {
+   "title": "Még néhány perc és éjfélt üt az óra... - Összeállítás Horváth Jenő dalaiból",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-RFY0L2RPTFFIUHBCbi9wbXlFSTJGRVVzZVZCbENQNUc5TUdIS1laNktOdz0",
+   "desc": "Még néhány perc és éjfélt üt az óra, Járom az utam, Este fess a pesti nő – ugye ismerősen csengenek ezek a címek? A műsorban Horváth Jenő zeneszerző művei hangzanak el kitűnő…",
+   "first_seen": "2026-12-30",
+   "type": "műsor"
+  },
+  {
+   "title": "Nevezz csak Cucinak! - Hofi Géza műsora",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-TXBIU0hjYVI5eGN3Nk9zbkVVMFZMa1N1UmYwUmZWV1VvdUZuYmZBcHdFZz0",
+   "desc": "A magyar szocializmus kritikája Hofi Géza utánozhatatlan stílusában 1982-ből a Mikroszkóp Színpadról.",
+   "first_seen": "2026-12-30",
+   "type": "műsor"
+  },
+  {
+   "title": "Szilveszter 1989. - BUÉK '90",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-amVVbS9rZHdnOG5FcnlTU051U1Nybm1JM1ZnbERqM1VhS2xiSlJBalZ4Yz0",
+   "desc": "A történelmi 1989-es évünket búcsúztató szilveszteri összeállítást láthatják kedves nézőink. A műsorvezető természetesen Antal Imre volt, a műsorban pedig legendás szórakoztató…",
+   "first_seen": "2026-12-30",
+   "type": "műsor"
+  },
+  {
+   "title": "Aranyoskáim - Igaz mesék Salamon Béláról 2. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=QXJhbnlvc2vDoWltIC0gSWdheiBtZXPDqWsgU2FsYW1vbiBCw6lsw6Fyw7Ns",
+   "desc": "Salamon Béla színész, színházigazgató, humorista, karcolat- és élcíró életének vidám és szomorú jelenetei elevenednek fel, közben a huszadik század első felének emlékezetes…",
+   "first_seen": "2026-12-30",
+   "type": "sorozat"
+  },
+  {
+   "title": "Nádas-borsh 1. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TsOhZGFzLWJvcnNo",
+   "desc": "Nádas György életízesítő showműsorában sok humorral, iróniával, zenével szórakoztatja nézőinket. A mai este fellépői: Benedek Miklós, Heilig Gábor, Katona János, Kern András,…",
+   "first_seen": "2026-12-30",
+   "type": "sorozat"
+  },
+  {
+   "title": "Az élet szép, az élet minden",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-UzJKdHZ4RHlHSTFIMnpRR1crWVBzTUx2SmJvU3Y0Ty8rdDNLWURERG5RQT0",
+   "desc": "A szilveszterre készült összeállításban magyar musicalslágereket hallhatnak neves előadók közreműködésében. Hotel Menthol, Padlás, Képzelt riport, István, a király, Mária…",
+   "first_seen": "2026-12-30",
+   "type": "műsor"
+  },
+  {
+   "title": "Aranyoskáim - Igaz mesék Salamon Béláról 1. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=QXJhbnlvc2vDoWltIC0gSWdheiBtZXPDqWsgU2FsYW1vbiBCw6lsw6Fyw7Ns",
+   "desc": "Salamon Béla színész, színházigazgató, humorista, karcolat- és élcíró életének vidám és szomorú jelenetei elevenednek fel, közben a huszadik század első felének emlékezetes…",
+   "first_seen": "2026-12-30",
+   "type": "sorozat"
+  },
+  {
+   "title": "Nótaszó Lakodalmas nóták",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TsOzdGFzesOz",
+   "desc": "A Magyar Televízió 1981-ben rögzített felvételén Gránát Zsuzsa, Máté Ottilia, Dombi István és Takács Béla énekel. Suki András és zenekara muzsikál.",
+   "first_seen": "2026-12-30",
+   "type": "sorozat"
+  },
+  {
+   "title": "retrock Szilveszteri Retrock",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=cmV0cm9jaw==",
+   "desc": "A Szilveszteri Retrock adásában a legnagyobb slágerek ezúttal egészen új megvilágításba kerülnek! Felidézzük az 1966-os I. Táncdalfesztivál szilveszteri paródiáját – amelyet még…",
+   "first_seen": "2026-12-30",
+   "type": "sorozat"
+  },
   {
    "title": "Az ókori Hellász hatodik rész: A demokrácia fényes százada",
    "url": "https://nemzetiarchivum.hu/m3/open?series=QXogw7Nrb3JpIEhlbGzDoXN6",
