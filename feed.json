@@ -2,6 +2,62 @@
  "updated": "2027-01-01",
  "items": [
   {
+   "title": "Tűzvonalban Öt török, öt görög hány ember?",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=VMWxenZvbmFsYmFu",
+   "desc": "Miközben az állomány a Vám- és Pénzügyőrséggel közös akcióra készül, Edit Bordás segítségét kéri az apja miatt. Demsa bosszúhadjárata lesújt az oroszokra, és a Denise elleni…",
+   "first_seen": "2027-01-01",
+   "type": "sorozat"
+  },
+  {
+   "title": "Györgyike, drága gyermek",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-YS9lRmdWOVdjR1lmMWhwSy8vWTMrSW5jRHNCQnlGSW1WdjlnNWl0eGtHND0",
+   "desc": "Györgyike 17 éves, illúziókkal teli színinövendék, aki fellázad a szülei által szorgalmazott gazdag nagyiparossal kötendő házasság ellen. Lázadása azonban hamar kudarcba fullad s…",
+   "first_seen": "2027-01-01",
+   "type": "műsor"
+  },
+  {
+   "title": "Szerelmes földrajz Ifjúságom láthatatlan világa - Belvárosi csavargások - Bene Gábor",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=U3plcmVsbWVzIGbDtmxkcmFqeg==",
+   "desc": "Bene Gabit hétéves kora óta ismerem. A barátom. Együtt jártunk általános iskolába, majd gimnáziumba, mígnem harmadikban kimaradt. Nemcsak a suliból, az országból is. Kanadai…",
+   "first_seen": "2027-01-01",
+   "type": "sorozat"
+  },
+  {
+   "title": "Van egy fantasztikus ötlete? Bednai Nándor és Kállai István műsora 3. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=VmFuIGVneSBmYW50YXN6dGlrdXMgw7Z0bGV0ZT8=",
+   "desc": "Műsorunkban a nézők által beküldött fantasztikus ötletek közül válogattunk és egyiket-másikat kiváló művészeink elő is adják. Fellép többek közt Csala Zsuzsa, Mányai Zsuzsa,…",
+   "first_seen": "2027-01-01",
+   "type": "sorozat"
+  },
+  {
+   "title": "Kincsestár Korda György",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=S2luY3Nlc3TDoXI=",
+   "desc": "Szem nem marad szárazon! Korda György pályájának első 41 évét idézi fel műsorunk.",
+   "first_seen": "2027-01-01",
+   "type": "sorozat"
+  },
+  {
+   "title": "Örökös Tagság Polgár László (1997.)",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-MlJRQ25VZ2VUQ2ZLK0psYjJsd1krNE9OS2dPTWFyci9rTklEa0s1aEo0Yz0",
+   "desc": "Polgár László megható őszinteséggel beszél életéről, pályájáról. Közben részletet láthatunk nagy szerepeiből, többek között A sevillai borbélyból, a Don Carlosból, a Fidelióból, A…",
+   "first_seen": "2027-01-01",
+   "type": "műsor"
+  },
+  {
+   "title": "Le a cipővel I. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TGUgYSBjaXDFkXZlbA==",
+   "desc": "Palánk, Bádogos, Cseppcsányi és a többiek először mennek többnapos sátorozásra a Duna-partra felügyelet nélkül. A szülők titokban megbízzák a helybelieket, figyeljék fiaikat,…",
+   "first_seen": "2027-01-01",
+   "type": "sorozat"
+  },
+  {
+   "title": "Főtér Határátkelő - Kassa",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RsWRdMOpcg==",
+   "desc": "Fedezzük fel együtt a határon túli magyarok lakta városokat is! A mai adásban Kassa és környéke lát vendégül bennünket, ahol megtanulunk gulykát, azaz krumplis gombócot és kassai…",
+   "first_seen": "2027-01-01",
+   "type": "sorozat"
+  },
+  {
    "title": "A világ közepe",
    "url": "https://nemzetiarchivum.hu/m3/open?id=M3-alR4enNPa1VpUGlPNGFxOFNMSldFek43TkRGZnU3TjRwRGc1Y0RLWkxFYz0",
    "desc": "Mátyás király vállát nemcsak a kormányzás terhe, de a nősülés kötelessége is nyomja. Hogy a gondoktól szabaduljon, álruhában vadászni megy. Így jut el Gyevibe, a világ közepére,…",
@@ -283,7 +339,7 @@
   },
   {
    "title": "Hosszú még az út ... - Máté Péter műsora",
-   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-ejZCK0o3YWtUbWJoMmYvWjZkZzl5WFliVytHMXQ5dG1hZU12Z2NpYnNLST0",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-L1RYR1VNbHpHeG90TU1wR09yNWlDbFlHZ2hrTEUwSEpQUm1NclpSQlBCQT0",
    "desc": "Máté Péter magyar és világslágereket énekel.",
    "first_seen": "2026-12-27",
    "type": "műsor"
