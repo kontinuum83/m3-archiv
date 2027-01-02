@@ -1,6 +1,69 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
+  {
+   "title": "Budapesti Zenei Hetek Kodály Zoltán: Psalmus Hungaricus",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=QnVkYXBlc3RpIFplbmVpIEhldGVr",
+   "desc": "Az 1968-as Budapesti Zenei Hetek keretében Kodály Zoltán Psalmus Hungaricus című művét a Magyar Állami Hangversenyzenekar adta elő Doráti Antal vezényletével. Közreműködött a…",
+   "first_seen": "2027-01-02",
+   "type": "sorozat"
+  },
+  {
+   "title": "Zenés TV Színház Mozart és Salieri",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=WmVuw6lzIFRWIFN6w61uaMOheg==",
+   "desc": "Rimszkij-Korszakov operája Puskin drámájának felhasználásával a zseni és a mesterember között feszülő ellentétet mutatja be. Antonio Salieri, a megbecsült olasz zeneszerző…",
+   "first_seen": "2027-01-02",
+   "type": "sorozat"
+  },
+  {
+   "title": "Költői életem - Pályarajz Nemes Nagy Ágnesről",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-UnJ2Zi95dngwQ1BxVUdxR1hBUE9DdUNvc0V3YVI3a1FLTXBTOEtSbnBQUT0",
+   "desc": "Nemes Nagy Ágnes költői világa, életútja személyes vallomásain, önéletrajzi emlékein és versein keresztül elevenedik meg a filmben.",
+   "first_seen": "2027-01-02",
+   "type": "műsor"
+  },
+  {
+   "title": "Mókatár Walter Béla: Mellékhatás",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TcOza2F0w6Fy",
+   "desc": "Vajon mi történik, ha egy egyszerű hátviszketésre adott gyógyszernek mellékhatásai lesznek? Walter Béla vidám jelenetéből kiderül. Az orvos szerepében Sinkovits Imre, a beteg…",
+   "first_seen": "2027-01-02",
+   "type": "sorozat"
+  },
+  {
+   "title": "A körtvélyesi csíny",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-MU5jVkZpUFQwaHZlRTVpUlQ3Yy9XVVdvd0ZEc3hHSVphRkFIc04zWHRvTT0",
+   "desc": "A körtvélyesi csíny egy képviselőválasztási csalás történetét meséli el egy szerelmi szál beiktatásával, rendkívül tanulságosan és szórakoztatóan. A tévéjáték Mikszáth Kálmán Két…",
+   "first_seen": "2027-01-02",
+   "type": "műsor"
+  },
+  {
+   "title": "Szeszélyes évszakok 1984. 18.",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=U3plc3rDqWx5ZXMgw6l2c3pha29rIDE5ODQu",
+   "desc": "1981. március 7-én indult a Magyar Televízió és a magyar kabarétörténelem egyik legjelentősebb sorozata, a Szeszélyes évszakok. A szórakoztató műsorfolyam hamar elnyerte a nézők…",
+   "first_seen": "2027-01-02",
+   "type": "sorozat"
+  },
+  {
+   "title": "Le a cipővel II. rész",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=TGUgYSBjaXDFkXZlbA==",
+   "desc": "Hat gyerek elhatározza, hogy három napot a Duna-parton sátorozik a vad természetben. Csapatokra oszlanak, majd megkezdődik a számháború a szigetlakók és a partlakók között.…",
+   "first_seen": "2027-01-02",
+   "type": "sorozat"
+  },
+  {
+   "title": "Csináljuk a fesztivált! 12/1.",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=Q3NpbsOhbGp1ayBhIGZlc3p0aXbDoWx0IQ==",
+   "desc": "Harmadjára indul útjára a Csináljuk a fesztivált! dalverseny. Míg a korábbi évadokban magyar dalok versenyeztek, az idei évadban külföldi slágerek kerültek be a válogatásba. Az…",
+   "first_seen": "2027-01-02",
+   "type": "sorozat"
+  },
+  {
+   "title": "Kerekek és lépések Dél-alföldi szőlővidék",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=S2VyZWtlayDDqXMgbMOpcMOpc2Vr",
+   "desc": "Szőlő- és gyümölcstermelő községeken vezet keresztül utunk: Hajós, Császártöltés, Kecel és Kiskőrös mutatkoznak be a nézőknek.",
+   "first_seen": "2027-01-02",
+   "type": "sorozat"
+  },
   {
    "title": "Tűzvonalban Öt török, öt görög hány ember?",
    "url": "https://nemzetiarchivum.hu/m3/open?series=VMWxenZvbmFsYmFu",
