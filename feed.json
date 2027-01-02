@@ -2,6 +2,13 @@
  "updated": "2027-01-02",
  "items": [
   {
+   "title": "Főtér Zirc",
+   "url": "https://nemzetiarchivum.hu/m3/open?series=RsWRdMOpcg==",
+   "desc": "Fedezzük fel együtt Magyarországot! A mai adásban Zirc és környéke lát vendégül bennünket, ahol megtanulhatunk vörösboros-vargányás vaddisznóragut főzni.",
+   "first_seen": "2027-01-02",
+   "type": "sorozat"
+  },
+  {
    "title": "Budapesti Zenei Hetek Kodály Zoltán: Psalmus Hungaricus",
    "url": "https://nemzetiarchivum.hu/m3/open?series=QnVkYXBlc3RpIFplbmVpIEhldGVr",
    "desc": "Az 1968-as Budapesti Zenei Hetek keretében Kodály Zoltán Psalmus Hungaricus című művét a Magyar Állami Hangversenyzenekar adta elő Doráti Antal vezényletével. Közreműködött a…",
@@ -17,7 +24,7 @@
   },
   {
    "title": "Költői életem - Pályarajz Nemes Nagy Ágnesről",
-   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-UnJ2Zi95dngwQ1BxVUdxR1hBUE9DdUNvc0V3YVI3a1FLTXBTOEtSbnBQUT0",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-K3ZGZmpXVDdpaVJyc3pIL3JJdW1QTGxZK2VDL1ZOMGNGNGRiNm5SdVVHcz0",
    "desc": "Nemes Nagy Ágnes költői világa, életútja személyes vallomásain, önéletrajzi emlékein és versein keresztül elevenedik meg a filmben.",
    "first_seen": "2027-01-02",
    "type": "műsor"
@@ -31,7 +38,7 @@
   },
   {
    "title": "A körtvélyesi csíny",
-   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-MU5jVkZpUFQwaHZlRTVpUlQ3Yy9XVVdvd0ZEc3hHSVphRkFIc04zWHRvTT0",
+   "url": "https://nemzetiarchivum.hu/m3/open?id=M3-dS9ZUG9Gb2UzQ1Z6VHVDMGoybUhLTitPem9tWFFIdUN3Q3VrSEV3aTIxVT0",
    "desc": "A körtvélyesi csíny egy képviselőválasztási csalás történetét meséli el egy szerelmi szál beiktatásával, rendkívül tanulságosan és szórakoztatóan. A tévéjáték Mikszáth Kálmán Két…",
    "first_seen": "2027-01-02",
    "type": "műsor"
